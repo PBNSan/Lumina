@@ -1,0 +1,8 @@
+{
+  "name": "Lumina Tour: AI Landmark Explorer",
+  "description": "Discover the stories behind the world's most iconic landmarks with AI-powered vision, search-grounded history, and narrated AR experiences.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
